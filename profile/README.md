@@ -1,6 +1,6 @@
-# Welcome to SciGet.org
+# Welcome to Sciget.org
 
-Run scientific software anywhere. SciGet.org is an open-source platform for running containerised scientific tools on laptops, cloud infrastructure, and HPC systems. 
+Run scientific software anywhere. Sciget.org is an open-source platform for running containerised scientific tools on laptops, cloud infrastructure, and HPC systems. 
 
 - **Get started:** [Install and use SciGet](https://sciget.org/get-started/).
 - **Useful resources:** [How SciGet works](https://sciget.org/about/) and [the SciGet website](https://sciget.org/).
