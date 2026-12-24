@@ -12,8 +12,8 @@ Instead, report them privately in one of these ways:
 
 - **Email:** [mail.neurodesk@gmail.com](mailto:mail.neurodesk@gmail.com) or
   [scigetorg@gmail.com](mailto:scigetorg@gmail.com)
-- **GitHub:** open the affected repository's **Security** tab and choose
-  **Report a vulnerability**
+- **GitHub:** where available, open the affected repository's
+  **Security and quality** tab and choose **Report a vulnerability**
 
 Please include:
 
